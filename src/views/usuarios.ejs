@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css"></link>
+    <title>Usuarios</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/usuarios">Usuarios</a>
+            <a href="/productos">Productos</a>
+            <a href="/carritos">Carritos</a>
+        </nav>
+    </header>
+    <h1>Usuarios</h1>
+    <main>
+        <section class="users">
+            <%usuarios.forEach(usuario=>{%>
+                <div>
+                    <article>
+                        <h2><td><%=usuario.email%></td></h2>
+                        <p><td><%=usuario.username%></td></p>
+                        <p><td><%=usuario.name.firstname%></td></p>
+                        <p><td><%=usuario.name.lastname%></td></p>
+                    </article>
+                </div>
+                <%})%>
+        </section>
+    </main>
+</body>
+</html>
